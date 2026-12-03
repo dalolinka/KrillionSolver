@@ -1,0 +1,95 @@
+[
+  {
+    "model": "openai/gpt-oss-120b",
+    "question": "Name something you wear on your head.",
+    "api": [
+      {
+        "reported_model": "openai/gpt-oss-120b",
+        "raw": [
+          "Balaclava",
+          "Fez",
+          "Tricorne",
+          "Shower Cap",
+          "Sleep Bonnet",
+          "Welding Mask",
+          "Fascinator",
+          "Pith Helmet"
+        ]
+      }
+    ],
+    "ranked": [
+      "Balaclava",
+      "Fez",
+      "Tricorne",
+      "Shower Cap",
+      "Sleep Bonnet",
+      "Welding Mask",
+      "Fascinator",
+      "Pith Helmet"
+    ],
+    "ms": 1166.9,
+    "cache_ms": 4.0
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "question": "Name something that fits in your pocket.",
+    "api": [
+      {
+        "reported_model": "openai/gpt-oss-20b",
+        "raw": [
+          "Pocketknife",
+          "Keychain",
+          "Silicone wallet",
+          "Coin purse",
+          "Miniature compass",
+          "USB flash drive",
+          "Pocket watch",
+          "Stash pouch"
+        ]
+      }
+    ],
+    "ranked": [
+      "Pocketknife",
+      "Keychain",
+      "Silicone wallet",
+      "Coin purse",
+      "Miniature compass",
+      "USB flash drive",
+      "Pocket watch",
+      "Stash pouch"
+    ],
+    "ms": 213.2,
+    "cache_ms": 6.5
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "question": "Name something that fits in your pocket.",
+    "api": [
+      {
+        "reported_model": "openai/gpt-oss-120b",
+        "raw": [
+          "Pocketknife",
+          "Miniature compass",
+          "Travel-size hand sanitizer",
+          "Compact mirror",
+          "Pocket-sized notebook",
+          "USB flash drive",
+          "Lip balm tube",
+          "Keychain flashlight"
+        ]
+      }
+    ],
+    "ranked": [
+      "Pocketknife",
+      "Miniature compass",
+      "Travel-size hand sanitizer",
+      "Compact mirror",
+      "Pocket-sized notebook",
+      "USB flash drive",
+      "Lip balm tube",
+      "Keychain flashlight"
+    ],
+    "ms": 367.5,
+    "cache_ms": 14.4
+  }
+]

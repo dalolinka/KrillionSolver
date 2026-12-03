@@ -1,0 +1,609 @@
+[
+  {
+    "question": "Name something you wear on your head.",
+    "local": null,
+    "best": "Fascinator",
+    "source": "AI",
+    "reason": "recognizable overlooked topic example",
+    "raw": [
+      "Hat",
+      "Fascinator",
+      "Teacup",
+      "Fez"
+    ],
+    "matched": [],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 76.8,
+    "replay_ms": 108.7
+  },
+  {
+    "question": "Name something found at a birthday party.",
+    "local": "Piñata",
+    "best": "Cake Server",
+    "source": "AI",
+    "reason": "recognizable overlooked topic example",
+    "raw": [
+      "Cake",
+      "Cake Server",
+      "Radiator Hose",
+      "Balloon Pump"
+    ],
+    "matched": [
+      "Name something you see at a birthday party."
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 34.0,
+    "replay_ms": 55.2
+  },
+  {
+    "question": "Name a national capital city.",
+    "local": "Ngerulmud",
+    "best": "Ngerulmud",
+    "source": "Related",
+    "reason": "recognizable overlooked topic example",
+    "raw": [
+      "Oslo",
+      "Palikir",
+      "New York City",
+      "Moroni"
+    ],
+    "matched": [
+      "Name the capital city of any country",
+      "Name a capital city in the Americas",
+      "Name a national capital that is not its country's largest city",
+      "Name a world capital city south of the equator",
+      "Name the capital city of a European country",
+      "Name a national capital city that starts with B",
+      "Name the capital city of an Asian country",
+      "Name a national capital city that starts with A or C"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 162.1,
+    "replay_ms": 88.2
+  },
+  {
+    "question": "Name a superpower.",
+    "local": "Rebuild vision",
+    "best": "Psychometry",
+    "source": "AI",
+    "reason": "recognizable overlooked topic example",
+    "raw": [
+      "Flying",
+      "Psychometry",
+      "Aetheric Attunement",
+      "Technopathy"
+    ],
+    "matched": [
+      "Name a superpower Superman has in the comics or movies",
+      "Name a superpower any superhero has in the MCU"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 76.5,
+    "replay_ms": 85.4
+  },
+  {
+    "question": "Name something found in a bedroom.",
+    "local": null,
+    "best": "Valet Stand",
+    "source": "AI",
+    "reason": "eligible; recognition and rarity uncertain",
+    "raw": [
+      "Bed",
+      "Valet Stand",
+      "Parking Meter",
+      "Pillow Protector"
+    ],
+    "matched": [],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 56.4,
+    "replay_ms": 36.1
+  },
+  {
+    "question": "Name something found in a garage.",
+    "local": null,
+    "best": "Bench Vise",
+    "source": "AI",
+    "reason": "recognizable overlooked topic example",
+    "raw": [
+      "Car",
+      "Bench Vise",
+      "Ski Lift",
+      "Oil Drain Pan"
+    ],
+    "matched": [],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 28.8,
+    "replay_ms": 39.9
+  },
+  {
+    "question": "Name something found in a hospital.",
+    "local": null,
+    "best": "Privacy Curtain",
+    "source": "AI",
+    "reason": "recognizable overlooked topic example",
+    "raw": [
+      "Nurse",
+      "Privacy Curtain",
+      "Railway Signal",
+      "Kidney Dish"
+    ],
+    "matched": [],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 25.8,
+    "replay_ms": 30.8
+  },
+  {
+    "question": "Name something made of glass.",
+    "local": null,
+    "best": "Hourglass",
+    "source": "AI",
+    "reason": "recognizable overlooked topic example",
+    "raw": [
+      "Window",
+      "Hourglass",
+      "Wool Scarf",
+      "Florence Flask"
+    ],
+    "matched": [],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 42.0,
+    "replay_ms": 65.3
+  },
+  {
+    "question": "Name something yellow.",
+    "local": "Canistel",
+    "best": "Canistel",
+    "source": "Related",
+    "reason": "high source result on a compatible prompt; current score unknown",
+    "raw": [
+      "Banana",
+      "Legal Pad",
+      "Obsidian",
+      "Tennis Ball"
+    ],
+    "matched": [
+      "Name a yellow fruit or vegetable"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 79.7,
+    "replay_ms": 69.8
+  },
+  {
+    "question": "Name something that is very loud.",
+    "local": null,
+    "best": "Air Horn",
+    "source": "AI",
+    "reason": "name attested elsewhere; contextual relevance and rarity uncertain",
+    "raw": [
+      "Thunder",
+      "Air Horn",
+      "Felt Slipper",
+      "Fog Signal"
+    ],
+    "matched": [],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 59.0,
+    "replay_ms": 78.1
+  },
+  {
+    "question": "Name something that fits in your pocket.",
+    "local": null,
+    "best": "Guitar Pick",
+    "source": "AI",
+    "reason": "eligible; recognition and rarity uncertain",
+    "raw": [
+      "Keys",
+      "Guitar Pick",
+      "Grand Piano",
+      "Collar Stay"
+    ],
+    "matched": [],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 50.5,
+    "replay_ms": 64.7
+  },
+  {
+    "question": "Name a type of cheese.",
+    "local": "Vacherin Mont d'Or",
+    "best": "Vacherin Mont d'Or",
+    "source": "Archive",
+    "reason": "high exact archive result",
+    "raw": [
+      "Cheddar",
+      "Cabrales",
+      "Brioche",
+      "Brunost"
+    ],
+    "matched": [
+      "Name a type of cheese"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 33.1,
+    "replay_ms": 86.1
+  },
+  {
+    "question": "Name a dessert.",
+    "local": "Mock apple pie",
+    "best": "Mock apple pie",
+    "source": "Related",
+    "reason": "high source result on a compatible prompt; current score unknown",
+    "raw": [
+      "Cake",
+      "Syllabub",
+      "Pinnacles Desert",
+      "Clafoutis"
+    ],
+    "matched": [
+      "Name a dessert that's made out of dough"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 78.2,
+    "replay_ms": 74.6
+  },
+  {
+    "question": "Name a coffee drink.",
+    "local": "Egg coffee",
+    "best": "Egg coffee",
+    "source": "Archive",
+    "reason": "high exact archive result",
+    "raw": [
+      "Latte",
+      "Cortado",
+      "Earl Grey",
+      "Affogato"
+    ],
+    "matched": [
+      "Name a coffee drink"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 32.6,
+    "replay_ms": 74.1
+  },
+  {
+    "question": "Name a Japanese dish.",
+    "local": "Fugu",
+    "best": "Fugu",
+    "source": "Archive",
+    "reason": "high exact archive result",
+    "raw": [
+      "Sushi",
+      "Chawanmushi",
+      "Paella",
+      "Oyakodon"
+    ],
+    "matched": [
+      "Name a Japanese dish"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 33.5,
+    "replay_ms": 70.4
+  },
+  {
+    "question": "Name a famous scientist.",
+    "local": "Ibn al-Haytham",
+    "best": "Ibn al-Haytham",
+    "source": "Archive",
+    "reason": "high exact archive result",
+    "raw": [
+      "Albert Einstein",
+      "Lise Meitner",
+      "Ada Wong",
+      "Chien-Shiung Wu"
+    ],
+    "matched": [
+      "Name a famous scientist"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 24.8,
+    "replay_ms": 46.4
+  },
+  {
+    "question": "Name a classical composer.",
+    "local": "Gesualdo",
+    "best": "Gesualdo",
+    "source": "Related",
+    "reason": "high source result on a compatible prompt; current score unknown",
+    "raw": [
+      "Mozart",
+      "Fanny Hensel",
+      "Claude Monet",
+      "Clara Schumann"
+    ],
+    "matched": [
+      "Name a famous classical composer"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 39.4,
+    "replay_ms": 42.8
+  },
+  {
+    "question": "Name a famous novel.",
+    "local": null,
+    "best": "Moby-Dick",
+    "source": "AI",
+    "reason": "eligible; recognition and rarity uncertain",
+    "raw": [
+      "Moby-Dick",
+      "The Leopard",
+      "The Raven",
+      "The Moonstone"
+    ],
+    "matched": [],
+    "obvious": true,
+    "invalid": false,
+    "local_ms": 26.0,
+    "replay_ms": 32.8
+  },
+  {
+    "question": "Name a video game.",
+    "local": "Civilization VI",
+    "best": "Civilization VI",
+    "source": "Related",
+    "reason": "high source result on a compatible prompt; current score unknown",
+    "raw": [
+      "Minecraft",
+      "Grim Fandango",
+      "Nintendo Switch",
+      "Katamari Damacy"
+    ],
+    "matched": [
+      "Name a battle royale video game (no browser-only games)",
+      "Name a video game that has earned over $1 billion",
+      "Name a video game that includes Mario"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 59.8,
+    "replay_ms": 44.2
+  },
+  {
+    "question": "Name a prehistoric creature.",
+    "local": "Leaellynasaura",
+    "best": "Leaellynasaura",
+    "source": "Related",
+    "reason": "high source result on a compatible prompt; current score unknown",
+    "raw": [
+      "Tyrannosaurus Rex",
+      "Megatherium",
+      "House Sparrow",
+      "Anomalocaris"
+    ],
+    "matched": [
+      "Name a dinosaur",
+      "Name a prehistoric mammal"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 39.2,
+    "replay_ms": 53.6
+  },
+  {
+    "question": "Name an animal that starts with S.",
+    "local": "Solenodon",
+    "best": "Solenodon",
+    "source": "Roblox",
+    "reason": "high confirmed same-question average",
+    "raw": [
+      "Snake",
+      "Solenodon",
+      "Wombat",
+      "Saiga"
+    ],
+    "matched": [
+      "Name an animal that starts with S"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 23.0,
+    "replay_ms": 91.1
+  },
+  {
+    "question": "Name an animal that starts with W.",
+    "local": null,
+    "best": "Wolf",
+    "source": "AI",
+    "reason": "name attested elsewhere; contextual relevance and rarity uncertain",
+    "raw": [
+      "Wolf",
+      "Wryneck",
+      "Tapir",
+      "Waxwing"
+    ],
+    "matched": [],
+    "obvious": true,
+    "invalid": false,
+    "local_ms": 41.9,
+    "replay_ms": 63.0
+  },
+  {
+    "question": "Name a chemical element that starts with P.",
+    "local": "Protactinium",
+    "best": "Protactinium",
+    "source": "Archive",
+    "reason": "exact archive membership; points unknown",
+    "raw": [
+      "Phosphorus",
+      "Protactinium",
+      "Gold",
+      "Promethium"
+    ],
+    "matched": [
+      "Name a chemical element that starts with P"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 23.5,
+    "replay_ms": 72.0
+  },
+  {
+    "question": "Name an element that is a gas at room temperature.",
+    "local": "Fluorine",
+    "best": "Fluorine",
+    "source": "Related",
+    "reason": "high source result on a compatible prompt; current score unknown",
+    "raw": [
+      "Oxygen",
+      "Krypton",
+      "Silver",
+      "Xenon"
+    ],
+    "matched": [
+      "Name a chemical element that is a gas at room temperature"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 40.7,
+    "replay_ms": 72.8
+  },
+  {
+    "question": "Name a volcano.",
+    "local": null,
+    "best": "Nyiragongo",
+    "source": "AI",
+    "reason": "name attested elsewhere; contextual relevance and rarity uncertain",
+    "raw": [
+      "Mount Vesuvius",
+      "Nyiragongo",
+      "Great Rift Valley",
+      "Piton de la Fournaise"
+    ],
+    "matched": [],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 53.9,
+    "replay_ms": 53.7
+  },
+  {
+    "question": "Name a waterfall.",
+    "local": null,
+    "best": "Dettifoss",
+    "source": "AI",
+    "reason": "eligible; recognition and rarity uncertain",
+    "raw": [
+      "Niagara Falls",
+      "Dettifoss",
+      "Lake Erie",
+      "Tugela Falls"
+    ],
+    "matched": [],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 42.3,
+    "replay_ms": 47.8
+  },
+  {
+    "question": "Name a sport that starts with B.",
+    "local": null,
+    "best": "Bandy",
+    "source": "AI",
+    "reason": "name attested elsewhere; contextual relevance and rarity uncertain",
+    "raw": [
+      "Basketball",
+      "Bandy",
+      "Tennis",
+      "Boccia"
+    ],
+    "matched": [],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 45.2,
+    "replay_ms": 66.6
+  },
+  {
+    "question": "Name a Marvel character.",
+    "local": "Monica Rambeau",
+    "best": "Monica Rambeau",
+    "source": "Related",
+    "reason": "high source result on a compatible prompt; current score unknown",
+    "raw": [
+      "Spider-Man",
+      "Cloak",
+      "Aquaman",
+      "Moonstone"
+    ],
+    "matched": [
+      "Name a villain from a Marvel Cinematic Universe movie",
+      "Name a protagonist of a Marvel Cinematic Universe movie",
+      "Name a Marvel superhero."
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 94.2,
+    "replay_ms": 78.9
+  },
+  {
+    "question": "Name a phone brand.",
+    "local": "Handspring",
+    "best": "Handspring",
+    "source": "Related",
+    "reason": "high source result on a compatible prompt; current score unknown",
+    "raw": [
+      "Apple",
+      "Fairphone",
+      "Android",
+      "Vertu"
+    ],
+    "matched": [
+      "Name a mobile phone brand"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 41.6,
+    "replay_ms": 81.9
+  },
+  {
+    "question": "Name a music festival.",
+    "local": "Snowbombing",
+    "best": "Snowbombing",
+    "source": "Archive",
+    "reason": "high exact archive result",
+    "raw": [
+      "Coachella",
+      "WOMAD",
+      "Glastonbury Tor",
+      "Sziget"
+    ],
+    "matched": [
+      "Name a music festival"
+    ],
+    "obvious": false,
+    "invalid": false,
+    "local_ms": 124.4,
+    "replay_ms": 52.2
+  },
+  {
+    "question": "Name a historical dynasty.",
+    "local": null,
+    "best": "Tudor",
+    "source": "AI",
+    "reason": "name attested elsewhere; contextual relevance and rarity uncertain",
+    "raw": [
+      "Tudor",
+      "Merovingian",
+      "Mount Olympus",
+      "Achaemenid"
+    ],
+    "matched": [],
+    "obvious": true,
+    "invalid": false,
+    "local_ms": 28.9,
+    "replay_ms": 61.7
+  }
+]

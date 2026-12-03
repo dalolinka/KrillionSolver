@@ -1,0 +1,24 @@
+.env
+.env.*
+.venv/
+.vscode/
+desktop.ini
+__pycache__/
+*.py[cod]
+*.log
+*.log.*
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+/ocr_config.json
+/ocr_config.tmp
+
+# These four benchmark results are linked from RANKING_REPORT.md.
+/backups/*
+!/backups/pre-ranking-20261124-233610/
+/backups/pre-ranking-20261124-233610/*
+!/backups/pre-ranking-20261124-233610/baseline.json
+!/backups/pre-ranking-20261124-233610/replay.json
+!/backups/pre-ranking-20261124-233610/live-comparison.json
+!/backups/pre-ranking-20261124-233610/timings.json

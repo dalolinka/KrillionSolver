@@ -1,0 +1,21 @@
+
+{
+    "Name an animal that starts with S": [
+        {"answer": "Solenodon", "score": 85, "verified": true},
+        {"answer": "Saiga", "score": null, "verified": false},
+        {"answer": "Sengi", "score": null, "verified": false}
+    ],
+    "Name a chemical element that starts with P": [
+        {"answer": "Protactinium", "score": null, "verified": false},
+        {"answer": "Promethium", "score": null, "verified": false}
+    ],
+    "Name a brand of soft drink": [
+        {"answer": "Moxie", "score": null, "verified": false},
+        {"answer": "Vimto", "score": null, "verified": false},
+        {"answer": "Inca Kola", "score": null, "verified": false}
+    ],
+    "Name a type of natural disaster": [
+        {"answer": "Limnic Eruption", "score": null, "verified": false},
+        {"answer": "Pyroclastic Flow", "score": null, "verified": false}
+    ]
+}
